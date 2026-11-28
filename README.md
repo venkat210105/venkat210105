@@ -9,7 +9,7 @@ B.Tech in Information Technology, MLR Institute of Technology (CGPA 8.95/10, 202
 ## What I'm working on
 
 - **At Juspay:** a proxy-based (MITM) record/replay testing system that took connector-test coverage in GitHub Actions from 8 to 25 connectors, so tests no longer depend on unstable third-party sandboxes. I also own CI/CD health across GitHub Actions and Jenkins (50+ connectors) and reliability for a distributed payments backend.
-- **Open source:** 21 changes merged into Hyperswitch, plus code review and CI work, from [my contributions account](https://github.com/venkatakarthikm-maker).
+- **Open source:** 21 changes merged into Hyperswitch, plus code review and CI work, from [my contributions account](https://github.com/venkatakarthikm-maker). [View the merged pull requests](https://github.com/juspay/hyperswitch/pulls?q=is%3Apr+is%3Amerged+author%3Avenkatakarthikm-maker).
 
 ## Featured project
 
